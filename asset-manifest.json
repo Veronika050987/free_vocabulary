@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/free_vocabulary/static/css/main.1518701b.css",
+    "main.js": "/free_vocabulary/static/js/main.e6ff2ee6.js",
+    "static/js/453.99a4fe6b.chunk.js": "/free_vocabulary/static/js/453.99a4fe6b.chunk.js",
+    "index.html": "/free_vocabulary/index.html",
+    "main.1518701b.css.map": "/free_vocabulary/static/css/main.1518701b.css.map",
+    "main.e6ff2ee6.js.map": "/free_vocabulary/static/js/main.e6ff2ee6.js.map",
+    "453.99a4fe6b.chunk.js.map": "/free_vocabulary/static/js/453.99a4fe6b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1518701b.css",
+    "static/js/main.e6ff2ee6.js"
+  ]
+}
